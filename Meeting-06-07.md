@@ -42,3 +42,4 @@ Brainstorming:
 9. big data?
    1. big data - unstructured data
    2. storing internet - analysis, indexing, searching.
+
