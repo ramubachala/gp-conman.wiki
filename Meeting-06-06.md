@@ -23,20 +23,23 @@ Backend Event processor:
        - { min priority queue...of size X. } 
   2. UserId - userid.
   
-2. Media:
-   1.MediaId
+2. Media: 
+   1. MediaId
    13. description.
-   2.ShortenUrl
-   3.FileName
-   4.Url
-   5.Size
-   6.UserId
-   7.ExpiresAt
-   8.Likes/dislikes
-   9.UploadedDate
-   10.Type
-   11.Reshares
-   12.Blocked
+   2. ShortenUrl
+   3. FileName
+   4. Url
+   5. Size
+   6. UserId
+   7. ExpiresAt
+   8. Likes/dislikes
+   9. UploadedDate
+   10. Type
+   11. Reshares
+   12. Blocked
+   13. [1,2,3,4] - (dynamic column)
+
+
  
 Homework items:
 Mocha/Chai - nodejs testing frameworks.
