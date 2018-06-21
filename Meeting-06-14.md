@@ -9,7 +9,10 @@ command to run mongo server...locally inside a container
 
 docker run -p 27017:27017 --name conman-mongodb -d mongo
 
-install mongo-express to talk to this server.
+install mongo-express to talk to this server. 
+     or 
+run docker run --link conman-mongodb:mongo -p 8081:8081 mongo-express
+
 
 
 
