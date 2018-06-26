@@ -1,0 +1,1 @@
+[ES6 high level bullet points](https://ponyfoo.com/articles/es6)
